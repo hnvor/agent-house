@@ -1,0 +1,12 @@
+node_modules/
+.demo/
+# personal data: chats, the house, agents' work, voice model
+house.json*
+sessions.json*
+settings.json*
+work/
+pages/
+backup/
+voice/
+.env
+*.log

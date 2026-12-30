@@ -1,0 +1,19 @@
+{
+  "name": "agent-house",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A cutaway 3D house in the browser where every resident is a real Claude Code session",
+  "scripts": {
+    "start": "node serve.mjs",
+    "demo": "node demo.mjs",
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=20.11"
+  },
+  "optionalDependencies": {
+    "@fugood/whisper.node": "1.2.0-rc.4",
+    "@fugood/node-whisper-win32-x64-vulkan": "1.2.0-rc.4"
+  }
+}

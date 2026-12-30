@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>House</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+    <script src="rescue.js"></script>
+    <script type="importmap">
+      { "imports": { "three": "./lib/three.module.min.js" } }
+    </script>
+  </head>
+  <body>
+    <div id="stage"><div id="tags"></div></div>
+    <div id="hud"><b id="coins"></b><span id="time"></span></div>
+    <div id="tip" hidden></div>
+    <div id="toast" aria-live="polite"></div>
+    <div id="ear" hidden><i></i><span></span></div>
+    <nav id="bar"></nav>
+    <section id="shop" class="panel" hidden>
+      <header>
+        <div id="tabs"></div>
+        <button id="shopx" aria-label="Close">✕</button>
+      </header>
+      <div id="goods"></div>
+      <p id="how"></p>
+    </section>
+    <section id="side" class="panel" hidden>
+      <header>
+        <h2></h2>
+        <button aria-label="Close">✕</button>
+      </header>
+      <div class="in"></div>
+    </section>
+    <section id="menu" class="panel" hidden></section>
+    <aside id="talk" class="panel" hidden>
+      <header>
+        <h2 id="who"></h2>
+        <button id="close" aria-label="Close the conversation">✕</button><span id="what"></span>
+      </header>
+      <div id="log" aria-live="polite"></div>
+      <form>
+        <textarea id="say" rows="2" placeholder="Give a task or reply" aria-label="Message"></textarea>
+        <div class="acts">
+          <button class="main">Send</button><button type="button" id="mic">Speak</button
+          ><button type="button" id="work" hidden>Open page</button
+          ><button type="button" id="stop" hidden>Stop</button>
+        </div>
+      </form>
+      <details id="more">
+        <summary>Teammate settings</summary>
+        <div class="set">
+          <select id="model" aria-label="Model"></select
+          ><select id="effort" aria-label="Effort"></select
+          ><select id="mode" aria-label="Edits and permissions"></select>
+        </div>
+        <div class="acts">
+          <button id="show">Find the room</button><button id="dir">Folder</button><button id="treat">Treat</button
+          ><button id="hush">Voice: on</button><button id="fresh">New chat</button><button id="fire">Dismiss</button>
+        </div>
+      </details>
+    </aside>
+    <div id="paper" class="panel" hidden>
+      <header>
+        <h2></h2>
+        <button aria-label="Close the page">✕</button>
+      </header>
+      <iframe sandbox="allow-scripts allow-popups" title="Teammate work"></iframe>
+    </div>
+    <div id="load">
+      <div>
+        <h1>House</h1>
+        <p>Arranging the furniture</p>
+        <i><b></b></i>
+      </div>
+    </div>
+    <script type="module" src="game.js"></script>
+  </body>
+</html>
